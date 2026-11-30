@@ -1559,6 +1559,78 @@
         "name": "nova roleta (2)7.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/Créditos/fundo créditos.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Créditos/fundo créditos.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Créditos/Card Toshio.PNG",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Créditos/Card Toshio.PNG",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Créditos/Card Luiz.PNG",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Créditos/Card Luiz.PNG",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Créditos/Card Sarah.PNG",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Créditos/Card Sarah.PNG",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Créditos/Card Vanessa.PNG",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Créditos/Card Vanessa.PNG",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Créditos/Card Vanessa.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Créditos/Card Vanessa.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Créditos/Título Créditos .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Créditos/Título Créditos .png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Créditos/Botão voltar 2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Créditos/Botão voltar 2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Créditos/Orientacao.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Créditos/Orientacao.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -3883,6 +3955,7 @@
           "colorG": 144,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Clique",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -38791,7 +38864,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.43357743047023806,
+        "zoomFactor": 0.40575189059438316,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -38799,23 +38872,6 @@
       "objectsGroups": [],
       "variables": [],
       "instances": [
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 718,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Créditos",
-          "persistentUuid": "a1720bef-84d6-4ee1-822c-931839719a26",
-          "width": 1284,
-          "x": 0,
-          "y": 1,
-          "zOrder": 1,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
         {
           "angle": 0,
           "customSize": true,
@@ -38829,6 +38885,142 @@
           "x": 486,
           "y": 612,
           "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 725,
+          "keepRatio": true,
+          "layer": "",
+          "name": "FundoCreditos",
+          "persistentUuid": "be7ba6ef-9bca-4545-9271-f22f6bfce707",
+          "width": 1285,
+          "x": -2,
+          "y": -3,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 522,
+          "keepRatio": true,
+          "layer": "",
+          "name": "CardToshio",
+          "persistentUuid": "48e9c753-b201-4539-90ba-e07a9ec6afe7",
+          "width": 329,
+          "x": 74,
+          "y": 52,
+          "zOrder": 5,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 556,
+          "keepRatio": true,
+          "layer": "",
+          "name": "CardLuiz",
+          "persistentUuid": "5d0b7d08-3bdc-41c3-8af6-9e8ad6d25711",
+          "width": 361,
+          "x": 324,
+          "y": 47,
+          "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 523,
+          "keepRatio": true,
+          "layer": "",
+          "name": "CardSarah",
+          "persistentUuid": "c7c57647-5ca7-4079-9593-66677f5964b3",
+          "width": 322,
+          "x": 611,
+          "y": 54,
+          "zOrder": 7,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 492,
+          "keepRatio": true,
+          "layer": "",
+          "name": "CardVanessa",
+          "persistentUuid": "a939cd74-17e7-46d8-8ba2-8126ed3cc1b3",
+          "width": 290,
+          "x": 894,
+          "y": 77,
+          "zOrder": 8,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 178,
+          "keepRatio": true,
+          "layer": "",
+          "name": "TituloCreditos",
+          "persistentUuid": "a87941d3-a605-4d59-882e-c0f09191a15e",
+          "width": 644,
+          "x": 313,
+          "y": -23,
+          "zOrder": 9,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 101,
+          "keepRatio": true,
+          "layer": "",
+          "name": "BotaoVoltar2",
+          "persistentUuid": "9662e8eb-4759-4f73-b13a-96751fcd63ff",
+          "width": 408,
+          "x": 430,
+          "y": 624,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 561,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Orientacao",
+          "persistentUuid": "0078bfcd-f1cd-4164-8122-ba17577ba147",
+          "width": 1014,
+          "x": 130,
+          "y": 287,
+          "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -39017,6 +39209,558 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "FundoCreditos",
+          "persistentUuid": "21bc24bc-9d7f-4df6-9750-936fcc01db2d",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Créditos/fundo créditos.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 1536,
+                            "y": 0
+                          },
+                          {
+                            "x": 1536,
+                            "y": 864
+                          },
+                          {
+                            "x": 0,
+                            "y": 864
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "CardToshio",
+          "persistentUuid": "8712ff0b-6004-44a8-b62f-a741b67de535",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [
+            {
+              "effectType": "Glow",
+              "name": "Power-up Glow",
+              "doubleParameters": {
+                "distance": 18,
+                "innerStrength": 0,
+                "outerStrength": 8
+              },
+              "stringParameters": {
+                "color": "126;211;33"
+              },
+              "booleanParameters": {}
+            }
+          ],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Créditos/Card Toshio.PNG",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 130,
+                            "y": 203
+                          },
+                          {
+                            "x": 895,
+                            "y": 203
+                          },
+                          {
+                            "x": 895,
+                            "y": 1449
+                          },
+                          {
+                            "x": 130,
+                            "y": 1449
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "CardLuiz",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [
+            {
+              "effectType": "Glow",
+              "name": "Power-up Glow",
+              "doubleParameters": {
+                "distance": 18,
+                "innerStrength": 0,
+                "outerStrength": 8
+              },
+              "stringParameters": {
+                "color": "126;211;33"
+              },
+              "booleanParameters": {}
+            }
+          ],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Créditos/Card Luiz.PNG",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 158,
+                            "y": 210
+                          },
+                          {
+                            "x": 866,
+                            "y": 210
+                          },
+                          {
+                            "x": 866,
+                            "y": 1372
+                          },
+                          {
+                            "x": 158,
+                            "y": 1372
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "CardSarah",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [
+            {
+              "effectType": "Glow",
+              "name": "Power-up Glow",
+              "doubleParameters": {
+                "distance": 18,
+                "innerStrength": 0,
+                "outerStrength": 8
+              },
+              "stringParameters": {
+                "color": "126;211;33"
+              },
+              "booleanParameters": {}
+            }
+          ],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Créditos/Card Sarah.PNG",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 100,
+                            "y": 149
+                          },
+                          {
+                            "x": 925,
+                            "y": 149
+                          },
+                          {
+                            "x": 925,
+                            "y": 1439
+                          },
+                          {
+                            "x": 100,
+                            "y": 1439
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "CardVanessa",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [
+            {
+              "effectType": "Glow",
+              "name": "Power-up Glow",
+              "doubleParameters": {
+                "distance": 19,
+                "innerStrength": 0,
+                "outerStrength": 8
+              },
+              "stringParameters": {
+                "color": "126;211;33"
+              },
+              "booleanParameters": {}
+            }
+          ],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Créditos/Card Vanessa.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 70,
+                            "y": 32
+                          },
+                          {
+                            "x": 950,
+                            "y": 32
+                          },
+                          {
+                            "x": 950,
+                            "y": 1474
+                          },
+                          {
+                            "x": 70,
+                            "y": 1474
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "TituloCreditos",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Créditos/Título Créditos .png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 58,
+                            "y": 108
+                          },
+                          {
+                            "x": 2113,
+                            "y": 108
+                          },
+                          {
+                            "x": 2113,
+                            "y": 584
+                          },
+                          {
+                            "x": 58,
+                            "y": 584
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "BotaoVoltar2",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [
+            {
+              "effectType": "Glow",
+              "name": "Power-up Glow",
+              "doubleParameters": {
+                "distance": 15,
+                "innerStrength": 0,
+                "outerStrength": 7
+              },
+              "stringParameters": {
+                "color": "243;233;124"
+              },
+              "booleanParameters": {}
+            }
+          ],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Créditos/Botão voltar 2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 163,
+                            "y": 146
+                          },
+                          {
+                            "x": 2009,
+                            "y": 146
+                          },
+                          {
+                            "x": 2009,
+                            "y": 550
+                          },
+                          {
+                            "x": 163,
+                            "y": 550
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Orientacao",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Créditos/Orientacao.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 57,
+                            "y": 453
+                          },
+                          {
+                            "x": 1615,
+                            "y": 453
+                          },
+                          {
+                            "x": 1615,
+                            "y": 588
+                          },
+                          {
+                            "x": 57,
+                            "y": 588
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -39030,10 +39774,46 @@
           },
           {
             "objectName": "Créditos"
+          },
+          {
+            "objectName": "FundoCreditos"
+          },
+          {
+            "objectName": "CardToshio"
+          },
+          {
+            "objectName": "TituloCreditos"
+          },
+          {
+            "objectName": "BotaoVoltar2"
+          },
+          {
+            "objectName": "Orientacao"
+          },
+          {
+            "objectName": "CardLuiz"
+          },
+          {
+            "objectName": "CardSarah"
+          },
+          {
+            "objectName": "CardVanessa"
           }
         ]
       },
       "events": [
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Clique"
+        },
         {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
@@ -39051,7 +39831,7 @@
                 "value": "IsCursorOnObject"
               },
               "parameters": [
-                "BotãoVoltar",
+                "BotaoVoltar2",
                 "",
                 "",
                 ""
@@ -39088,7 +39868,7 @@
                 "value": "IsCursorOnObject"
               },
               "parameters": [
-                "BotãoVoltar",
+                "BotaoVoltar2",
                 "",
                 "",
                 ""
@@ -39101,10 +39881,10 @@
                 "value": "ScalableCapability::ScalableBehavior::SetValue"
               },
               "parameters": [
-                "BotãoVoltar",
+                "BotaoVoltar2",
                 "Scale",
                 "=",
-                "0.15"
+                "0.16"
               ]
             },
             {
@@ -39112,7 +39892,7 @@
                 "value": "ChangeColor"
               },
               "parameters": [
-                "BotãoVoltar",
+                "BotaoVoltar2",
                 "\"146;140;140\""
               ]
             }
@@ -39135,7 +39915,7 @@
                 "value": "IsCursorOnObject"
               },
               "parameters": [
-                "BotãoVoltar",
+                "BotaoVoltar2",
                 "",
                 "",
                 ""
@@ -39148,10 +39928,10 @@
                 "value": "ScalableCapability::ScalableBehavior::SetValue"
               },
               "parameters": [
-                "BotãoVoltar",
+                "BotaoVoltar2",
                 "Scale",
                 "=",
-                "0.15"
+                "0.16"
               ]
             },
             {
@@ -39159,16 +39939,508 @@
                 "value": "ChangeColor"
               },
               "parameters": [
-                "BotãoVoltar",
+                "BotaoVoltar2",
                 "\"255;255;255\""
               ]
             }
           ]
         },
         {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [],
-          "actions": []
+          "colorB": 226,
+          "colorG": 144,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Hover",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 226,
+                "g": 92,
+                "r": 52,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Card Toshio"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardToshio",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "no"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "CardToshio",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardToshio",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "yes"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "CardToshio",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardToshio",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "no"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 28,
+                "g": 231,
+                "r": 248,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Card Luiz"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardLuiz",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "no"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "CardLuiz",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardLuiz",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "yes"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "CardLuiz",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardLuiz",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "no"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 219,
+                "g": 16,
+                "r": 224,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Card Sarah"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardSarah",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "no"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "CardSarah",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardSarah",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "yes"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "CardSarah",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardSarah",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "no"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 254,
+                "g": 19,
+                "r": 144,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Card Vanessa"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardVanessa",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "no"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "CardVanessa",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardVanessa",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "yes"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "CardVanessa",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "CardVanessa",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "no"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 33,
+                "g": 211,
+                "r": 126,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Botão Voltar"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "BotaoVoltar2",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "no"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "BotaoVoltar2",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "BotaoVoltar2",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "yes"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "BotaoVoltar2",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                  },
+                  "parameters": [
+                    "BotaoVoltar2",
+                    "Effect",
+                    "\"Power-up Glow\"",
+                    "no"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
         }
       ],
       "layers": [
