@@ -146,16 +146,13 @@ Os recursos do jogo estão organizados em pastas para facilitar o desenvolviment
   </tr>
   <tr>
     <td align="center" valign="top">
-      <sub>Desenvolvedor e Designer Gráfico</sub>
+      <sub>Desenvolvedor, Designer Gráfico, Designer de Som e QA</sub>
     </td>
     <td align="center" valign="top">
-      <sub>Desenvolvedor</sub>
+      <sub>Desenvolvedora, Game Designer Educacional, Designer de Som e Roteirista</sub>
     </td>
     <td align="center" valign="top">
-      <sub>Game Designer Educacional e Roteirista</sub>
-    </td>
-    <td align="center" valign="top">
-      <sub>Game Designer Educacional</sub>
+      <sub>Game Designer Educacional, Designer de Som e Roteirista</sub>
     </td>
   </tr>
 </table>
