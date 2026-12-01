@@ -131,8 +131,6 @@ Os recursos do jogo estão organizados em pastas para facilitar o desenvolviment
         <img src="https://avatars.githubusercontent.com/u/169511919?v=4" width="100" alt="Luiz Felipe" />
       </a>
     </td>
-    <td align="center" width="25%">
-      <img src="https://avatars.githubusercontent.com/u/101885085?v=4" width="100" alt="Lucas Toshio" />
     </td>
     <td align="center" width="25%">
       <img src="https://avatars.githubusercontent.com/u/107573009?v=4" width="100" alt="Sarah Lima" />
@@ -143,7 +141,6 @@ Os recursos do jogo estão organizados em pastas para facilitar o desenvolviment
   </tr>
   <tr>
     <td align="center"><strong>Luiz Felipe</strong></td>
-    <td align="center"><strong>Lucas Toshio</strong></td>
     <td align="center"><strong>Sarah Lima</strong></td>
     <td align="center"><strong>Vanessa Alves</strong></td>
   </tr>
