@@ -2899,25 +2899,25 @@
       "name": "MusicaLigada",
       "persistentUuid": "3b64472d-59f9-4e2c-8be6-746d55947132",
       "type": "boolean",
-      "value": false
+      "value": true
     },
     {
       "name": "EfeitosLigados",
       "persistentUuid": "28a8287d-a6ec-4442-8c62-54a540dffcf7",
       "type": "boolean",
-      "value": false
+      "value": true
     },
     {
       "name": "VolumeEfeitos",
       "persistentUuid": "e9fdde15-eee2-4770-9e19-6f5997371cbf",
       "type": "number",
-      "value": 0
+      "value": 70
     },
     {
       "name": "VolumeMusica",
       "persistentUuid": "33240c26-b1c1-48bc-8b52-ef34d97209ed",
       "type": "number",
-      "value": 0
+      "value": 70
     }
   ],
   "layouts": [
@@ -2929,7 +2929,7 @@
       "r": 247,
       "renderer3DWorldScale": 100,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "v": 249,
       "uiSettings": {
@@ -2944,13 +2944,20 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.5468750000000044,
+        "zoomFactor": 0.49508400737489294,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
       },
       "objectsGroups": [],
-      "variables": [],
+      "variables": [
+        {
+          "name": "BotaoPressionado",
+          "persistentUuid": "2f5c6fc5-ff54-4fea-9e52-2b0e7784c96c",
+          "type": "string",
+          "value": ""
+        }
+      ],
       "instances": [
         {
           "angle": 0,
@@ -2991,23 +2998,6 @@
         {
           "angle": 0,
           "customSize": true,
-          "depth": 1,
-          "height": 181,
-          "keepRatio": true,
-          "layer": "",
-          "name": "BotaoJogar",
-          "persistentUuid": "53605bea-eb55-4236-a7f0-769ea61797fb",
-          "width": 543,
-          "x": 382,
-          "y": 418,
-          "zOrder": 7,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
           "depth": 2,
           "height": 603,
           "keepRatio": true,
@@ -3026,15 +3016,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 120,
+          "height": 79,
           "keepRatio": true,
           "layer": "",
           "name": "BotaoCreditos",
           "persistentUuid": "ee44489a-4352-469d-b02f-e38715581770",
-          "width": 320,
-          "x": 621,
-          "y": 554,
-          "zOrder": 11,
+          "width": 238,
+          "x": 677,
+          "y": 576,
+          "zOrder": 22,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -3179,15 +3169,32 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 105,
+          "height": 79,
           "keepRatio": true,
           "layer": "",
           "name": "BotaoConfig",
           "persistentUuid": "80e7d27a-a8df-46dd-8272-d8a546c7bc58",
-          "width": 270,
-          "x": 405,
-          "y": 564,
-          "zOrder": 21,
+          "width": 234,
+          "x": 424,
+          "y": 574,
+          "zOrder": 24,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 149,
+          "keepRatio": true,
+          "layer": "",
+          "name": "BotaoJogar",
+          "persistentUuid": "d1aef62d-67cb-4d98-b564-79dcaeb65a3f",
+          "width": 523,
+          "x": 395,
+          "y": 410,
+          "zOrder": 23,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -3317,7 +3324,7 @@
           ]
         },
         {
-          "adaptCollisionMaskAutomatically": true,
+          "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "BotaoJogar",
           "persistentUuid": "7a466778-0dc3-49a4-95c8-f91798bd29af",
@@ -3350,7 +3357,7 @@
                   "timeBetweenFrames": 0.08,
                   "sprites": [
                     {
-                      "hasCustomCollisionMask": true,
+                      "hasCustomCollisionMask": false,
                       "image": "assets/IU/Botão Jogar.png",
                       "points": [],
                       "originPoint": {
@@ -3364,26 +3371,7 @@
                         "x": 0,
                         "y": 0
                       },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 141,
-                            "y": 73
-                          },
-                          {
-                            "x": 945,
-                            "y": 73
-                          },
-                          {
-                            "x": 945,
-                            "y": 291
-                          },
-                          {
-                            "x": 141,
-                            "y": 291
-                          }
-                        ]
-                      ]
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -4486,6 +4474,16 @@
                     "",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Creditos\""
+                  ]
                 }
               ],
               "actions": [
@@ -4523,18 +4521,56 @@
                     "",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
                 }
               ],
               "actions": [
                 {
                   "type": {
-                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                    "value": "ScalableCapability::ScalableBehavior::SetY"
                   },
                   "parameters": [
                     "BotaoCreditos",
                     "Scale",
                     "=",
-                    "0.30"
+                    "677"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ScalableCapability::ScalableBehavior::SetX"
+                  },
+                  "parameters": [
+                    "BotaoCreditos",
+                    "Scale",
+                    "=",
+                    "572"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetSize"
+                  },
+                  "parameters": [
+                    "BotaoCreditos",
+                    "Resizable",
+                    "226",
+                    "75"
                   ]
                 },
                 {
@@ -4544,6 +4580,16 @@
                   "parameters": [
                     "BotaoCreditos",
                     "\"146;140;140\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Creditos\""
                   ]
                 }
               ]
@@ -4562,17 +4608,49 @@
                 },
                 {
                   "type": {
-                    "value": "IsCursorOnObject"
+                    "value": "StringVariable"
                   },
                   "parameters": [
-                    "BotaoCreditos",
-                    "",
-                    "",
-                    ""
+                    "BotaoPressionado",
+                    "=",
+                    "\"Creditos\""
                   ]
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "ScalableCapability::ScalableBehavior::SetX"
+                  },
+                  "parameters": [
+                    "BotaoCreditos",
+                    "Scale",
+                    "=",
+                    "677"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ScalableCapability::ScalableBehavior::SetY"
+                  },
+                  "parameters": [
+                    "BotaoCreditos",
+                    "Scale",
+                    "=",
+                    "576"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetSize"
+                  },
+                  "parameters": [
+                    "BotaoCreditos",
+                    "Resizable",
+                    "238",
+                    "79"
+                  ]
+                },
                 {
                   "type": {
                     "value": "ChangeColor"
@@ -4584,13 +4662,12 @@
                 },
                 {
                   "type": {
-                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                    "value": "SetStringVariable"
                   },
                   "parameters": [
-                    "BotaoCreditos",
-                    "Scale",
+                    "BotaoPressionado",
                     "=",
-                    "0.30"
+                    "\"\""
                   ]
                 }
               ]
@@ -4629,6 +4706,16 @@
                     "",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Config\""
+                  ]
                 }
               ],
               "actions": [
@@ -4666,18 +4753,56 @@
                     "",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
+                  ]
                 }
               ],
               "actions": [
                 {
                   "type": {
-                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                    "value": "ScalableCapability::ScalableBehavior::SetX"
                   },
                   "parameters": [
                     "BotaoConfig",
                     "Scale",
                     "=",
-                    "0.13"
+                    "424"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ScalableCapability::ScalableBehavior::SetY"
+                  },
+                  "parameters": [
+                    "BotaoConfig",
+                    "Scale",
+                    "=",
+                    "576"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetSize"
+                  },
+                  "parameters": [
+                    "BotaoConfig",
+                    "Resizable",
+                    "222",
+                    "75"
                   ]
                 },
                 {
@@ -4687,6 +4812,16 @@
                   "parameters": [
                     "BotaoConfig",
                     "\"146;140;140\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Config\""
                   ]
                 }
               ]
@@ -4705,26 +4840,47 @@
                 },
                 {
                   "type": {
-                    "value": "IsCursorOnObject"
+                    "value": "StringVariable"
                   },
                   "parameters": [
-                    "BotaoConfig",
-                    "",
-                    "",
-                    ""
+                    "BotaoPressionado",
+                    "=",
+                    "\"Config\""
                   ]
                 }
               ],
               "actions": [
                 {
                   "type": {
-                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                    "value": "ScalableCapability::ScalableBehavior::SetX"
                   },
                   "parameters": [
                     "BotaoConfig",
                     "Scale",
                     "=",
-                    "0.13"
+                    "424"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ScalableCapability::ScalableBehavior::SetY"
+                  },
+                  "parameters": [
+                    "BotaoConfig",
+                    "Scale",
+                    "=",
+                    "574"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetSize"
+                  },
+                  "parameters": [
+                    "BotaoConfig",
+                    "Resizable",
+                    "234",
+                    "79"
                   ]
                 },
                 {
@@ -4734,6 +4890,16 @@
                   "parameters": [
                     "BotaoConfig",
                     "\"255;255;255\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
                   ]
                 }
               ]
@@ -4782,6 +4948,16 @@
                     "=",
                     "1"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Jogar\""
+                  ]
                 }
               ],
               "actions": [
@@ -4828,6 +5004,16 @@
                     "FaseAtual",
                     "=",
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Jogar\""
                   ]
                 }
               ],
@@ -4876,6 +5062,16 @@
                     "=",
                     "3"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Jogar\""
+                  ]
                 }
               ],
               "actions": [
@@ -4913,18 +5109,56 @@
                     "",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
+                  ]
                 }
               ],
               "actions": [
                 {
                   "type": {
-                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                    "value": "ScalableCapability::ScalableBehavior::SetX"
                   },
                   "parameters": [
                     "BotaoJogar",
                     "Scale",
                     "=",
-                    "0.48"
+                    "406"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ScalableCapability::ScalableBehavior::SetY"
+                  },
+                  "parameters": [
+                    "BotaoJogar",
+                    "Scale",
+                    "=",
+                    "412"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetSize"
+                  },
+                  "parameters": [
+                    "BotaoJogar",
+                    "Resizable",
+                    "513",
+                    "145"
                   ]
                 },
                 {
@@ -4934,6 +5168,16 @@
                   "parameters": [
                     "BotaoJogar",
                     "\"146;140;140\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Jogar\""
                   ]
                 }
               ]
@@ -4952,26 +5196,47 @@
                 },
                 {
                   "type": {
-                    "value": "IsCursorOnObject"
+                    "value": "StringVariable"
                   },
                   "parameters": [
-                    "BotaoJogar",
-                    "",
-                    "",
-                    ""
+                    "BotaoPressionado",
+                    "=",
+                    "\"Jogar\""
                   ]
                 }
               ],
               "actions": [
                 {
                   "type": {
-                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                    "value": "ScalableCapability::ScalableBehavior::SetX"
                   },
                   "parameters": [
                     "BotaoJogar",
                     "Scale",
                     "=",
-                    "0.48"
+                    "395"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ScalableCapability::ScalableBehavior::SetY"
+                  },
+                  "parameters": [
+                    "BotaoJogar",
+                    "Scale",
+                    "=",
+                    "412"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetSize"
+                  },
+                  "parameters": [
+                    "BotaoJogar",
+                    "Resizable",
+                    "523",
+                    "149"
                   ]
                 },
                 {
@@ -4981,6 +5246,16 @@
                   "parameters": [
                     "BotaoJogar",
                     "\"255;255;255\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
                   ]
                 }
               ]
@@ -5006,6 +5281,16 @@
                   },
                   "parameters": [
                     ""
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "MusicPlaying"
+                  },
+                  "parameters": [
+                    "",
+                    "1"
                   ]
                 }
               ],
@@ -5210,13 +5495,20 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.5117784035210183,
+        "zoomFactor": 0.9296875000000014,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
       },
       "objectsGroups": [],
-      "variables": [],
+      "variables": [
+        {
+          "name": "BotaoPressionado",
+          "persistentUuid": "a954a715-8fc9-4a26-bf9a-d080fb2a65ea",
+          "type": "string",
+          "value": ""
+        }
+      ],
       "instances": [
         {
           "angle": 0,
@@ -5324,15 +5616,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 101,
+          "height": 114,
           "keepRatio": true,
           "layer": "",
           "name": "BotaoVoltar2",
           "persistentUuid": "9662e8eb-4759-4f73-b13a-96751fcd63ff",
           "width": 408,
           "x": 430,
-          "y": 624,
-          "zOrder": 10,
+          "y": 621,
+          "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -5349,7 +5641,7 @@
           "width": 1014,
           "x": 130,
           "y": 287,
-          "zOrder": 11,
+          "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -6107,6 +6399,16 @@
                 "",
                 ""
               ]
+            },
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "BotaoPressionado",
+                "=",
+                "\"Voltar\""
+              ]
             }
           ],
           "actions": [
@@ -6144,18 +6446,28 @@
                 "",
                 ""
               ]
+            },
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "BotaoPressionado",
+                "=",
+                "\"\""
+              ]
             }
           ],
           "actions": [
             {
               "type": {
-                "value": "ScalableCapability::ScalableBehavior::SetValue"
+                "value": "ResizableCapability::ResizableBehavior::SetSize"
               },
               "parameters": [
                 "BotaoVoltar2",
-                "Scale",
-                "=",
-                "0.16"
+                "Resizable",
+                "388",
+                "108"
               ]
             },
             {
@@ -6165,6 +6477,16 @@
               "parameters": [
                 "BotaoVoltar2",
                 "\"146;140;140\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "BotaoPressionado",
+                "=",
+                "\"Voltar\""
               ]
             }
           ]
@@ -6183,26 +6505,45 @@
             },
             {
               "type": {
-                "value": "IsCursorOnObject"
+                "value": "StringVariable"
               },
               "parameters": [
-                "BotaoVoltar2",
-                "",
-                "",
-                ""
+                "BotaoPressionado",
+                "=",
+                "\"Voltar\""
               ]
             }
           ],
           "actions": [
             {
               "type": {
-                "value": "ScalableCapability::ScalableBehavior::SetValue"
+                "value": "SetX"
               },
               "parameters": [
                 "BotaoVoltar2",
-                "Scale",
                 "=",
-                "0.16"
+                "430"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetY"
+              },
+              "parameters": [
+                "BotaoVoltar2",
+                "=",
+                "625"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetSize"
+              },
+              "parameters": [
+                "BotaoVoltar2",
+                "Resizable",
+                "408",
+                "114"
               ]
             },
             {
@@ -6212,6 +6553,16 @@
               "parameters": [
                 "BotaoVoltar2",
                 "\"255;255;255\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "BotaoPressionado",
+                "=",
+                "\"\""
               ]
             }
           ]
@@ -6753,6 +7104,12 @@
           "persistentUuid": "d4407666-c268-4bbe-86b8-217f7e27e95a",
           "type": "number",
           "value": 0
+        },
+        {
+          "name": "BotaoPressionado",
+          "persistentUuid": "5952acd8-f136-4613-aace-1d1e30ebcd33",
+          "type": "string",
+          "value": ""
         }
       ],
       "instances": [
@@ -7850,6 +8207,16 @@
                     "",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Voltar\""
+                  ]
                 }
               ],
               "actions": [
@@ -7887,18 +8254,28 @@
                     "",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
+                  ]
                 }
               ],
               "actions": [
                 {
                   "type": {
-                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                    "value": "ResizableCapability::ResizableBehavior::SetSize"
                   },
                   "parameters": [
                     "Botaovoltar",
-                    "Scale",
-                    "=",
-                    "0.16"
+                    "Resizable",
+                    "377",
+                    "118"
                   ]
                 },
                 {
@@ -7908,6 +8285,16 @@
                   "parameters": [
                     "Botaovoltar",
                     "\"146;140;140\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Voltar\""
                   ]
                 }
               ]
@@ -7926,26 +8313,45 @@
                 },
                 {
                   "type": {
-                    "value": "IsCursorOnObject"
+                    "value": "StringVariable"
                   },
                   "parameters": [
-                    "Botaovoltar",
-                    "",
-                    "",
-                    ""
+                    "BotaoPressionado",
+                    "=",
+                    "\"Voltar\""
                   ]
                 }
               ],
               "actions": [
                 {
                   "type": {
-                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                    "value": "SetX"
                   },
                   "parameters": [
                     "Botaovoltar",
-                    "Scale",
                     "=",
-                    "0.16"
+                    "8"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetY"
+                  },
+                  "parameters": [
+                    "Botaovoltar",
+                    "=",
+                    "592"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetSize"
+                  },
+                  "parameters": [
+                    "Botaovoltar",
+                    "Resizable",
+                    "387",
+                    "128"
                   ]
                 },
                 {
@@ -7955,6 +8361,16 @@
                   "parameters": [
                     "Botaovoltar",
                     "\"255;255;255\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
                   ]
                 }
               ]
@@ -7977,22 +8393,21 @@
               "conditions": [
                 {
                   "type": {
-                    "value": "IsCursorOnObject"
-                  },
-                  "parameters": [
-                    "BotaoMusica",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
                     "value": "MouseButtonFromTextReleased"
                   },
                   "parameters": [
                     "",
                     "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Musica\""
                   ]
                 }
               ],
@@ -8129,6 +8544,7 @@
           "colorG": 169,
           "colorR": 184,
           "creationTime": 0,
+          "folded": true,
           "name": "Música clique",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -8264,6 +8680,16 @@
                     "",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
+                  ]
                 }
               ],
               "actions": [
@@ -8274,6 +8700,16 @@
                   "parameters": [
                     "BotaoMusica",
                     "\"146;140;140\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Musica\""
                   ]
                 }
               ]
@@ -8292,13 +8728,12 @@
                 },
                 {
                   "type": {
-                    "value": "IsCursorOnObject"
+                    "value": "StringVariable"
                   },
                   "parameters": [
-                    "BotaoMusica",
-                    "",
-                    "",
-                    ""
+                    "BotaoPressionado",
+                    "=",
+                    "\"Musica\""
                   ]
                 }
               ],
@@ -8311,6 +8746,16 @@
                     "BotaoMusica",
                     "\"255;255;255\""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
+                  ]
                 }
               ]
             }
@@ -8322,6 +8767,7 @@
           "colorG": 202,
           "colorR": 219,
           "creationTime": 0,
+          "folded": true,
           "name": "Música volume",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -8359,6 +8805,89 @@
                     "=",
                     "GlobalVariable(VolumeMusica)",
                     ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "SliderVolume",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"SliderVolume\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"SliderVolume\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
                   ]
                 }
               ]
@@ -8415,7 +8944,6 @@
           "colorG": 202,
           "colorR": 219,
           "creationTime": 0,
-          "folded": true,
           "name": "Efeitos volume",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -8442,6 +8970,89 @@
                     "=",
                     "GlobalVariable(VolumeEfeitos)",
                     ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "SliderEfeitos",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"SliderEfeitos\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"SliderEfeitos\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
                   ]
                 }
               ]
@@ -8536,22 +9147,21 @@
               "conditions": [
                 {
                   "type": {
-                    "value": "IsCursorOnObject"
-                  },
-                  "parameters": [
-                    "BotaoEfeitos",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
                     "value": "MouseButtonFromTextReleased"
                   },
                   "parameters": [
                     "",
                     "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Efeitos\""
                   ]
                 }
               ],
@@ -8824,6 +9434,16 @@
                     "",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
+                  ]
                 }
               ],
               "actions": [
@@ -8834,6 +9454,16 @@
                   "parameters": [
                     "BotaoEfeitos",
                     "\"146;140;140\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"Efeitos\""
                   ]
                 }
               ]
@@ -8852,13 +9482,12 @@
                 },
                 {
                   "type": {
-                    "value": "IsCursorOnObject"
+                    "value": "StringVariable"
                   },
                   "parameters": [
-                    "BotaoEfeitos",
-                    "",
-                    "",
-                    ""
+                    "BotaoPressionado",
+                    "=",
+                    "\"Efeitos\""
                   ]
                 }
               ],
@@ -8870,6 +9499,16 @@
                   "parameters": [
                     "BotaoEfeitos",
                     "\"255;255;255\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "BotaoPressionado",
+                    "=",
+                    "\"\""
                   ]
                 }
               ]
@@ -13540,11 +14179,20 @@
                   },
                   "parameters": [
                     "",
-                    "1"
+                    "2"
                   ]
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "StopMusicChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "1"
+                  ]
+                },
                 {
                   "type": {
                     "value": "PlayMusicOnChannel"
@@ -13552,7 +14200,7 @@
                   "parameters": [
                     "",
                     "assets/Músicas/musica-ambiente.mp3",
-                    "1",
+                    "2",
                     "yes",
                     "70",
                     ""
@@ -13658,7 +14306,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Sistema de Clientes e Entrega de Flor",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -14455,7 +15102,7 @@
                     "",
                     "assets/Sons/sino-de-mesa.wav",
                     "",
-                    "25",
+                    "70",
                     "1"
                   ]
                 },
