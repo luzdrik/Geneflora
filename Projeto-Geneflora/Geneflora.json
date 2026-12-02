@@ -2272,6 +2272,30 @@
         "name": "assets/Clientes/Íris/errado.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/Clientes/Jacinto/pedido.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Clientes/Jacinto/pedido.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Clientes/Jacinto/certo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Clientes/Jacinto/certo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Clientes/Jacinto/errado.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Clientes/Jacinto/errado.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -2502,6 +2526,67 @@
           ]
         },
         {
+          "name": "Jacinto",
+          "persistentUuid": "affae857-de12-4df3-8738-1b81a4109881",
+          "type": "structure",
+          "children": [
+            {
+              "name": "CorSolicitada",
+              "persistentUuid": "cfa5c5a1-12a7-4428-9a08-47375f1ff564",
+              "type": "string",
+              "value": "Laranja"
+            },
+            {
+              "name": "GenotipoSolicitado",
+              "persistentUuid": "43e5c85a-12f9-41c6-beef-2d0142a0566e",
+              "type": "string",
+              "value": "aa"
+            },
+            {
+              "name": "Nome",
+              "persistentUuid": "695c7773-4955-4d43-acca-3a5dceae57cf",
+              "type": "string",
+              "value": "Jacinto"
+            },
+            {
+              "name": "Objeto",
+              "persistentUuid": "32acd6bc-33ef-4b72-8354-40e6ef89ee45",
+              "type": "string",
+              "value": "Cliente_Jacinto"
+            },
+            {
+              "name": "PedidoCorreto",
+              "persistentUuid": "94e68b8f-486e-4a0f-bf29-f5df2f1b205e",
+              "type": "string",
+              "value": "Fantástico! Essa é exatamente a amostra que eu estava procurando! Com essa flor, poderei avançar nos meus estudos sobre características recessivas e compreender melhor como elas são transmitidas entre as gerações. Excelente trabalho!"
+            },
+            {
+              "name": "PedidoErrado",
+              "persistentUuid": "c0c5be39-a40c-41b0-9804-c70262ad591a",
+              "type": "string",
+              "value": "Essa amostra não corresponde ao que estou procurando. Lembre-se de que preciso de uma flor laranja, cuja característica é expressa quando ela possui duas cópias do alelo recessivo (aa). Vamos revisar os cruzamentos e tentar novamente?"
+            },
+            {
+              "name": "TextoAguardando",
+              "persistentUuid": "70511bea-4c87-44fc-b4fa-d89bf0651595",
+              "type": "string",
+              "value": "Excelente! Esse exemplar será muito útil para minha pesquisa. Assim que você trouxer a flor, poderei dar início às análises. Agradeço pela ajuda! "
+            },
+            {
+              "name": "TextoEsperando",
+              "persistentUuid": "e2a3506a-7458-4e60-aef7-2bd32b1ae154",
+              "type": "string",
+              "value": "Espero que encontre a flor adequada. Preciso dar continuidade ao meu experimento assim que possível!"
+            },
+            {
+              "name": "TextoPedido",
+              "persistentUuid": "812a7591-d1e4-4718-80c5-e037ac18ca8d",
+              "type": "string",
+              "value": "Estou selecionando exemplares para um estudo de genética vegetal. Preciso de uma flor laranja homozigota recessiva (aa) para analisar a transmissão desse alelo. Você tem algum exemplar com essas características?"
+            }
+          ]
+        },
+        {
           "folded": true,
           "name": "Jasmin",
           "persistentUuid": "5cbf4b09-d0e6-47f1-8869-fd4a3d29f2b4",
@@ -2627,11 +2712,12 @@
               "name": "TextoPedido",
               "persistentUuid": "e9710dc6-8678-40cf-bef6-12f5f0c6b43a",
               "type": "string",
-              "value": "Olá! Tudo bem? Sou Érico, professor de Biologia. Estou preparando uma atividade prática para meus alunos sobre hereditariedade e expressão dos genes. Quero mostrar como duas flores podem ter a mesma aparência, mas apresentar diferenças em sua composição genética. Para isso, preciso de uma flor azul com genótipo homozigoto dominante (AA). Você consegue encontrar uma para minha aula?"
+              "value": "Olá! Tudo bem? Sou Érico, professor de Biologia, e estou preparando uma atividade sobre hereditariedade para meus alunos. Gostaria de encontrar uma flor azul com genótipo homozigoto dominante (AA). Você poderia me ajudar?"
             }
           ]
         },
         {
+          "folded": true,
           "name": "Íris",
           "persistentUuid": "ab591342-d306-4c7f-abef-5fb20e11e321",
           "type": "structure",
@@ -4784,6 +4870,7 @@
           "colorG": 144,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Clique",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -5653,7 +5740,7 @@
                     "assets/Músicas/musicafundo.wav",
                     "1",
                     "yes",
-                    "70",
+                    "GlobalVariable(VolumeMusica)",
                     "1"
                   ]
                 }
@@ -13673,6 +13760,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Música",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -13732,6 +13820,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Sistema das Moedas",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -13954,6 +14043,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Sistema de Clientes e Entrega de Flor",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -14356,6 +14446,14 @@
                     "=",
                     "1"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
                 }
               ],
               "actions": [
@@ -14367,6 +14465,15 @@
                     "ClienteAtual",
                     "=",
                     "\"Jasmin\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"EsperaCliente\""
                   ]
                 }
               ]
@@ -15147,29 +15254,6 @@
                   "parameters": [
                     "Seta",
                     ""
-                  ]
-                }
-              ],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Once"
-                      },
-                      "parameters": []
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Hide"
-                      },
-                      "parameters": [
-                        "Seta"
-                      ]
-                    }
                   ]
                 }
               ]
@@ -17282,6 +17366,14 @@
                     "True",
                     "True"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Seta"
+                  ]
                 }
               ]
             },
@@ -17961,6 +18053,14 @@
                     "EntregaCorreta",
                     "True",
                     "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Seta"
                   ]
                 }
               ]
@@ -18943,6 +19043,24 @@
                     "+",
                     "1"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "+",
+                    "\"Jasmin\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Seta"
+                  ]
                 }
               ]
             },
@@ -19243,6 +19361,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Lógica do Botão Próximo Nível e Menu Inicial",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -19269,19 +19388,27 @@
                     "",
                     "\"Left\""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "Visible"
+                  },
+                  "parameters": [
+                    "BotaoProximoNivel"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Fim\""
+                  ]
                 }
               ],
               "actions": [
-                {
-                  "type": {
-                    "value": "Scene"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Atendimento_Fase2\"",
-                    ""
-                  ]
-                },
                 {
                   "type": {
                     "value": "SetNumberVariable"
@@ -19290,6 +19417,306 @@
                     "FaseAtual",
                     "=",
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "IndiceCliente",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "PedidoAtivo",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EntregaSolicitada",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "FaseConcluida",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Inicializado",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.TemFlor",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.TemSementeFilho",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.Entregue",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.GenotipoSementeFilho",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.Animacao",
+                    "=",
+                    "\"Vaso Vazio\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.AnimacaoPlanta",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.QuadroPlanta",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.TemFlor",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.TemSementeFilho",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.Entregue",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.GenotipoSementeFilho",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.Animacao",
+                    "=",
+                    "\"Vaso Vazio\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.AnimacaoPlanta",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.QuadroPlanta",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.TemFlor",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.TemSementeFilho",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.Entregue",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.GenotipoSementeFilho",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.Animacao",
+                    "=",
+                    "\"Vaso Vazio\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.AnimacaoPlanta",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.QuadroPlanta",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EntregaCorreta",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "VasoFlorEntregue",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Scene"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Atendimento_Fase2\"",
+                    ""
                   ]
                 }
               ]
@@ -19316,9 +19743,327 @@
                     "",
                     "\"Left\""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "Visible"
+                  },
+                  "parameters": [
+                    "BotaoMenuInicial"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Fim\""
+                  ]
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "FaseAtual",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "IndiceCliente",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "PedidoAtivo",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EntregaSolicitada",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "FaseConcluida",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Inicializado",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.TemFlor",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.TemSementeFilho",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.Entregue",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.GenotipoSementeFilho",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.Animacao",
+                    "=",
+                    "\"Vaso Vazio\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.AnimacaoPlanta",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.QuadroPlanta",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.TemFlor",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.TemSementeFilho",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.Entregue",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.GenotipoSementeFilho",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.Animacao",
+                    "=",
+                    "\"Vaso Vazio\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.AnimacaoPlanta",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.QuadroPlanta",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.TemFlor",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.TemSementeFilho",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.Entregue",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.GenotipoSementeFilho",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.Animacao",
+                    "=",
+                    "\"Vaso Vazio\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.AnimacaoPlanta",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.QuadroPlanta",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EntregaCorreta",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "VasoFlorEntregue",
+                    "=",
+                    "0"
+                  ]
+                },
                 {
                   "type": {
                     "value": "Scene"
@@ -52310,7 +53055,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.6244537826600302,
+        "zoomFactor": 0.8141881203710316,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -52646,7 +53391,7 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 158,
+          "height": 149,
           "hidden": true,
           "keepRatio": true,
           "layer": "Pedido",
@@ -52654,9 +53399,9 @@
           "name": "TextoPedido",
           "persistentUuid": "9be00161-5fc9-45a9-9dc1-09f86ae7e6aa",
           "sealed": true,
-          "width": 604,
-          "x": 407,
-          "y": 42,
+          "width": 558,
+          "x": 397,
+          "y": 74,
           "zOrder": 18,
           "numberProperties": [],
           "stringProperties": [],
@@ -52667,7 +53412,7 @@
           "customSize": true,
           "depth": 1,
           "flippedX": true,
-          "height": 428,
+          "height": 414,
           "hidden": true,
           "keepRatio": true,
           "layer": "Pedido",
@@ -52675,9 +53420,9 @@
           "name": "Balao_Érico",
           "persistentUuid": "bc20ebeb-6595-4513-86df-a3b33371bae6",
           "sealed": true,
-          "width": 787,
+          "width": 729,
           "x": 310,
-          "y": -62,
+          "y": -48,
           "zOrder": 17,
           "numberProperties": [],
           "stringProperties": [],
@@ -52720,7 +53465,14 @@
           "zOrder": 31,
           "numberProperties": [],
           "stringProperties": [],
-          "initialVariables": []
+          "initialVariables": [
+            {
+              "name": "Dono",
+              "persistentUuid": "9228f8c1-a642-401d-9387-87c75f6c7a38",
+              "type": "number",
+              "value": 0
+            }
+          ]
         },
         {
           "angle": 0,
@@ -52849,7 +53601,7 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 113,
+          "height": 122,
           "hidden": true,
           "keepRatio": true,
           "layer": "Pedido Correto",
@@ -52857,9 +53609,9 @@
           "name": "TextoPedidoCorreto",
           "persistentUuid": "98a8907b-3840-4897-a4d8-979fc9ce01db",
           "sealed": true,
-          "width": 518,
+          "width": 490,
           "x": 458,
-          "y": 83,
+          "y": 75,
           "zOrder": 35,
           "numberProperties": [],
           "stringProperties": [],
@@ -52870,7 +53622,7 @@
           "customSize": true,
           "depth": 1,
           "flippedX": true,
-          "height": 420,
+          "height": 311,
           "hidden": true,
           "keepRatio": true,
           "layer": "Pedido Errado",
@@ -52878,9 +53630,9 @@
           "name": "Balao_Érico",
           "persistentUuid": "e1e6d002-19f0-4a7a-acb1-498bae4cbddd",
           "sealed": true,
-          "width": 635,
+          "width": 610,
           "x": 367,
-          "y": -70,
+          "y": 39,
           "zOrder": 36,
           "numberProperties": [],
           "stringProperties": [],
@@ -52897,7 +53649,7 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 184,
+          "height": 122,
           "hidden": true,
           "keepRatio": true,
           "layer": "Pedido Errado",
@@ -52905,9 +53657,9 @@
           "name": "TextoPedidoErrado",
           "persistentUuid": "05bd45ba-e6b6-4ce8-80f2-115ca324c403",
           "sealed": true,
-          "width": 480,
+          "width": 470,
           "x": 454,
-          "y": 55,
+          "y": 129,
           "zOrder": 37,
           "numberProperties": [],
           "stringProperties": [],
@@ -53167,7 +53919,7 @@
           "customSize": true,
           "depth": 1,
           "flippedX": true,
-          "height": 313,
+          "height": 316,
           "hidden": true,
           "keepRatio": true,
           "layer": "Pedido Correto",
@@ -53177,7 +53929,7 @@
           "sealed": true,
           "width": 630,
           "x": 364,
-          "y": -17,
+          "y": -20,
           "zOrder": 81,
           "numberProperties": [],
           "stringProperties": [],
@@ -53193,15 +53945,17 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 88,
+          "height": 123,
           "hidden": true,
           "keepRatio": true,
           "layer": "Pedido Correto",
+          "locked": true,
           "name": "TextoPedidoCorreto",
           "persistentUuid": "da574d4f-368a-4cd5-87e5-8e33eb97839c",
+          "sealed": true,
           "width": 472,
-          "x": 443,
-          "y": 87,
+          "x": 444,
+          "y": 64,
           "zOrder": 82,
           "numberProperties": [],
           "stringProperties": [],
@@ -53473,7 +54227,7 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 148,
+          "height": 120,
           "hidden": true,
           "keepRatio": true,
           "layer": "Pedido Errado",
@@ -53481,9 +54235,9 @@
           "name": "TextoGenotipoErrado",
           "persistentUuid": "f030a588-8713-40b9-bd0e-6f25bdfe5934",
           "sealed": true,
-          "width": 460,
-          "x": 455,
-          "y": 55,
+          "width": 458,
+          "x": 447,
+          "y": 119,
           "zOrder": 94,
           "numberProperties": [],
           "stringProperties": [],
@@ -53494,6 +54248,7 @@
           "customSize": true,
           "depth": 1,
           "height": 124,
+          "hidden": true,
           "keepRatio": true,
           "layer": "Pedido Errado",
           "locked": true,
@@ -53512,6 +54267,294 @@
               "persistentUuid": "eb2b3f38-0e88-432a-b195-531efba447a3",
               "type": "number",
               "value": 1
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 808,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "",
+          "locked": true,
+          "name": "Cliente_Jacinto",
+          "persistentUuid": "b980d040-ecc2-4739-aa95-ba8008d6e907",
+          "sealed": true,
+          "width": 779,
+          "x": -82,
+          "y": 157,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "flippedX": true,
+          "height": 411,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "Pedido",
+          "locked": true,
+          "name": "Balao_Jacinto",
+          "persistentUuid": "f794a939-3609-4312-9598-b1a8ccccf996",
+          "sealed": true,
+          "width": 686,
+          "x": 323,
+          "y": -51,
+          "zOrder": 96,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 156,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "Pedido",
+          "locked": true,
+          "name": "TextoPedido",
+          "persistentUuid": "b58974e9-4135-4339-9bc5-915b91731608",
+          "sealed": true,
+          "width": 510,
+          "x": 416,
+          "y": 57,
+          "zOrder": 97,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "Dono",
+              "persistentUuid": "fa2e292e-3a33-4228-9778-f910a9bc0841",
+              "type": "number",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 92,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "Aceitou Pedido",
+          "locked": true,
+          "name": "TextoAguardando",
+          "persistentUuid": "686007c7-a240-4f2a-a4ab-c3c02a4def9d",
+          "sealed": true,
+          "width": 386,
+          "x": 442,
+          "y": 120,
+          "zOrder": 99,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "Dono",
+              "persistentUuid": "9228f8c1-a642-401d-9387-87c75f6c7a38",
+              "type": "number",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "flippedX": true,
+          "height": 244,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "Aceitou Pedido",
+          "locked": true,
+          "name": "Balao_Jacinto",
+          "persistentUuid": "83f45048-387d-4b2a-955b-269d23a0152c",
+          "sealed": true,
+          "width": 542,
+          "x": 363,
+          "y": 60,
+          "zOrder": 98,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "TipoBalao",
+              "persistentUuid": "ffa50cc4-a5dd-46d4-96ee-347b8a355ca5",
+              "type": "number",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "flippedX": true,
+          "height": 244,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "Aguardando Pedido",
+          "locked": true,
+          "name": "Balao_Jacinto",
+          "persistentUuid": "4c732c64-5082-4283-b423-7ed2fcdf1265",
+          "sealed": true,
+          "width": 547,
+          "x": 334,
+          "y": 56,
+          "zOrder": 100,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "TipoBalao",
+              "persistentUuid": "ffa50cc4-a5dd-46d4-96ee-347b8a355ca5",
+              "type": "number",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 92,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "Aguardando Pedido",
+          "locked": true,
+          "name": "TextoEspera",
+          "persistentUuid": "02048d3f-6e18-4158-94cf-c1833ce95a98",
+          "sealed": true,
+          "width": 384,
+          "x": 416,
+          "y": 122,
+          "zOrder": 101,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "Dono",
+              "persistentUuid": "c70889ec-c94e-4857-84c4-8d72e8048f43",
+              "type": "number",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "flippedX": true,
+          "height": 293,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "Pedido Correto",
+          "locked": true,
+          "name": "Balao_Jacinto",
+          "persistentUuid": "cc005600-df1f-4a34-920f-023ffd78cffc",
+          "sealed": true,
+          "width": 651,
+          "x": 359,
+          "y": 1,
+          "zOrder": 102,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "TipoBalao",
+              "persistentUuid": "ffa50cc4-a5dd-46d4-96ee-347b8a355ca5",
+              "type": "number",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 116,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "Pedido Correto",
+          "locked": true,
+          "name": "TextoPedidoCorreto",
+          "persistentUuid": "5b4e3567-a2d4-4836-9553-592e3a67e3e9",
+          "sealed": true,
+          "width": 481,
+          "x": 442,
+          "y": 73,
+          "zOrder": 103,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "Dono",
+              "persistentUuid": "cb63ba62-971b-4fe1-8cb9-079af6433c4c",
+              "type": "number",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "flippedX": true,
+          "height": 293,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "Pedido Errado",
+          "locked": true,
+          "name": "Balao_Jacinto",
+          "persistentUuid": "c4aa87ab-2e4b-417b-8f83-42973a1e58a2",
+          "sealed": true,
+          "width": 651,
+          "x": 356,
+          "y": 44,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "TipoBalao",
+              "persistentUuid": "ffa50cc4-a5dd-46d4-96ee-347b8a355ca5",
+              "type": "number",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 119,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "Pedido Errado",
+          "locked": true,
+          "name": "TextoPedidoErrado",
+          "persistentUuid": "cc20dfe8-3225-4ccb-b786-39edb172b8f8",
+          "sealed": true,
+          "width": 470,
+          "x": 450,
+          "y": 117,
+          "zOrder": 105,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "Dono",
+              "persistentUuid": "8c6a0717-5bdb-4372-8317-8e34961eff56",
+              "type": "number",
+              "value": 2
             }
           ]
         }
@@ -55052,7 +56095,7 @@
               "name": "Dono",
               "persistentUuid": "9228f8c1-a642-401d-9387-87c75f6c7a38",
               "type": "number",
-              "value": 0
+              "value": 2
             }
           ],
           "effects": [],
@@ -55108,7 +56151,7 @@
           ],
           "effects": [],
           "behaviors": [],
-          "string": "Algum progresso na produção da minha flor?",
+          "string": "",
           "font": "Sniglet-Regular.ttf",
           "textAlignment": "left",
           "characterSize": 22,
@@ -55131,7 +56174,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Algum progresso na produção da minha flor?",
+            "text": "",
             "font": "Sniglet-Regular.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -55220,7 +56263,7 @@
           ],
           "effects": [],
           "behaviors": [],
-          "string": "Excelente! Essa é exatamente a flor que eu precisava! Vai ser um ótimo exemplo para mostrar aos meus alunos como o genótipo influencia as características de um organismo. Obrigado pela ajuda!",
+          "string": "",
           "font": "Sniglet-Regular.ttf",
           "textAlignment": "left",
           "characterSize": 20,
@@ -55243,7 +56286,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Excelente! Essa é exatamente a flor que eu precisava! Vai ser um ótimo exemplo para mostrar aos meus alunos como o genótipo influencia as características de um organismo. Obrigado pela ajuda!",
+            "text": "",
             "font": "Sniglet-Regular.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -55271,7 +56314,7 @@
           ],
           "effects": [],
           "behaviors": [],
-          "string": "Acho que essa flor não vai servir para minha atividade. Precisamos de uma flor azul! Que tal revisar os cruzamentos e tentar novamente?",
+          "string": "",
           "font": "Sniglet-Regular.ttf",
           "textAlignment": "left",
           "characterSize": 20,
@@ -55294,7 +56337,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Acho que essa flor não vai servir para minha atividade. Precisamos de uma flor azul! Que tal revisar os cruzamentos e tentar novamente?",
+            "text": "",
             "font": "Sniglet-Regular.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -55800,7 +56843,7 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "Aprendeu a realizar cruzamento de genótipos!",
+          "string": "Aprendeu a diferenciar fenótipos e genótipos!",
           "font": "Sniglet-Regular.ttf",
           "textAlignment": "left",
           "characterSize": 20,
@@ -55823,7 +56866,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Aprendeu a realizar cruzamento de genótipos!",
+            "text": "Aprendeu a diferenciar fenótipos e genótipos!",
             "font": "Sniglet-Regular.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -55943,6 +56986,231 @@
             "lineHeight": 0,
             "color": "0;0;0"
           }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Cliente_Jacinto",
+          "persistentUuid": "3b805a6b-e99b-4bd5-adcc-40762709fc4a",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Pedido",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Clientes/Jacinto/pedido.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 402,
+                            "y": 0
+                          },
+                          {
+                            "x": 882,
+                            "y": 0
+                          },
+                          {
+                            "x": 882,
+                            "y": 1263
+                          },
+                          {
+                            "x": 402,
+                            "y": 1263
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Certo",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Clientes/Jacinto/certo.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 402,
+                            "y": 0
+                          },
+                          {
+                            "x": 882,
+                            "y": 0
+                          },
+                          {
+                            "x": 882,
+                            "y": 1263
+                          },
+                          {
+                            "x": 402,
+                            "y": 1263
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Errado",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Clientes/Jacinto/errado.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 402,
+                            "y": 0
+                          },
+                          {
+                            "x": 882,
+                            "y": 0
+                          },
+                          {
+                            "x": 882,
+                            "y": 1263
+                          },
+                          {
+                            "x": 402,
+                            "y": 1263
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Balao_Jacinto",
+          "persistentUuid": "cdd0936b-3b47-44b2-b4d4-1b065dedf53d",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "TipoBalao",
+              "persistentUuid": "ffa50cc4-a5dd-46d4-96ee-347b8a355ca5",
+              "type": "number",
+              "value": 0
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/IU/Balão de fala.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 135,
+                            "y": 171
+                          },
+                          {
+                            "x": 1506,
+                            "y": 171
+                          },
+                          {
+                            "x": 1506,
+                            "y": 864
+                          },
+                          {
+                            "x": 135,
+                            "y": 864
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -56037,6 +57305,12 @@
           },
           {
             "objectName": "Balao_Íris"
+          },
+          {
+            "objectName": "Cliente_Jacinto"
+          },
+          {
+            "objectName": "Balao_Jacinto"
           },
           {
             "objectName": "FundoFaseConcluida"
@@ -56360,7 +57634,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Sistema de Clientes e Entrega de Flor",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -56716,6 +57989,14 @@
                     "=",
                     "1"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
                 }
               ],
               "actions": [
@@ -56727,6 +58008,59 @@
                     "ClienteAtual",
                     "=",
                     "\"Íris\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"EsperaCliente\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "IndiceCliente",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"EsperaCliente\""
                   ]
                 }
               ]
@@ -56979,6 +58313,258 @@
                   "parameters": [
                     "TextoNomeCliente",
                     "\"121;189;170\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Carregamento do Jacinto"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "GenotipoSolicitado",
+                    "=",
+                    "GlobalVariableString(Clientes.Jacinto.GenotipoSolicitado)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "NomeCliente",
+                    "=",
+                    "GlobalVariableString(Clientes.Jacinto.Nome)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "CorSolicitada",
+                    "=",
+                    "GlobalVariableString(Clientes.Jacinto.CorSolicitada)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedido",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TextoPedido",
+                    "Text",
+                    "=",
+                    "GlobalVariableString(Clientes.Jacinto.TextoPedido)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoAguardando",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TextoAguardando",
+                    "Text",
+                    "=",
+                    "GlobalVariableString(Clientes.Jacinto.TextoAguardando)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoEspera",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TextoEspera",
+                    "Text",
+                    "=",
+                    "GlobalVariableString(Clientes.Jacinto.TextoEsperando)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedidoCorreto",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TextoPedidoCorreto",
+                    "Text",
+                    "=",
+                    "GlobalVariableString(Clientes.Jacinto.PedidoCorreto)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TextoNomeCliente",
+                    "Text",
+                    "=",
+                    "GlobalVariableString(NomeCliente)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::Text::SetOutlineColor"
+                  },
+                  "parameters": [
+                    "TextoNomeCliente",
+                    "\"245;166;35\""
                   ]
                 }
               ]
@@ -57277,6 +58863,174 @@
                   },
                   "parameters": [
                     "Balao_Íris",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TextoPedido",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TextoNomeCliente",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "BotaoAceitar",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "1"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Surgimento e Pedido de Jacinto"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"EsperaCliente\"",
+                    ">",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "PedidoAtivo",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedido",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    "TipoBalao",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "assets/Sons/sino-de-mesa.wav",
+                    "",
+                    "GlobalVariable(VolumeEfeitos)",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ShowLayer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Pedido\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EntregaSolicitada",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Cliente_Jacinto",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
                     ""
                   ]
                 },
@@ -57949,6 +59703,310 @@
                 "textG": 0,
                 "textR": 0
               },
+              "comment": "Jacinto"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "BotaoAceitar",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    "TipoBalao",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedido",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"MensagemAguardo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "BotaoAceitar"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "PedidoAtivo",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoPedido"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    "TipoBalao",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoAguardando",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "PedidoAtivo",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ShowLayer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Aceitou Pedido\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetObjectTimer"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    "\"MensagemAguardo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TextoAguardando",
+                    "Text",
+                    "=",
+                    "GlobalVariableString(MensagemAguardando)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TextoAguardando",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoAguardando",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"MensagemAguardo\"",
+                    ">",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoAguardando"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PauseObjectTimer"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    "\"MensagemAguardo\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
               "comment": "Nova exibição de mensagem fixa do estado de Aguardando quando o jogador alterna de cena"
             },
             {
@@ -58501,6 +60559,297 @@
                   },
                   "parameters": [
                     "Cliente_Íris",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TextoPedido",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TextoNomeCliente",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "BotaoAceitar",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Jacinto"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "PedidoAtivo",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoEspera",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    "TipoBalao",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ShowLayer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Aguardando Pedido\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Cliente_Jacinto",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TextoNomeCliente",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TextoEspera",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoEspera",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EntregaSolicitada",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoEspera"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "PedidoAtivo",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedido",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    "TipoBalao",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ShowLayer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Pedido\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Cliente_Jacinto",
                     ""
                   ]
                 },
@@ -59480,192 +61829,661 @@
               ]
             },
             {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Jacinto"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EntregaSolicitada",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "PedidoAtivo",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "2"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EntregaSolicitada",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "PedidoAtivo",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "3"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "EstadoAtendimento",
+                        "=",
+                        "3"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Hide"
+                      },
+                      "parameters": [
+                        "Balao_Jacinto"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "ClienteAtual",
+                            "=",
+                            "\"Jacinto\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "TextoPedido",
+                            "Dono",
+                            "=",
+                            "2"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Hide"
+                          },
+                          "parameters": [
+                            "TextoPedido"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "ClienteAtual",
+                            "=",
+                            "\"Jacinto\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "TextoAguardando",
+                            "Dono",
+                            "=",
+                            "2"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Hide"
+                          },
+                          "parameters": [
+                            "TextoAguardando"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "ClienteAtual",
+                            "=",
+                            "\"Jacinto\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "TextoEspera",
+                            "Dono",
+                            "=",
+                            "2"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Hide"
+                          },
+                          "parameters": [
+                            "TextoEspera"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "ClienteAtual",
+                            "=",
+                            "\"Jacinto\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "TextoPedidoCorreto",
+                            "Dono",
+                            "=",
+                            "2"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Hide"
+                          },
+                          "parameters": [
+                            "TextoPedidoCorreto"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "ClienteAtual",
+                            "=",
+                            "\"Jacinto\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "TextoPedidoErrado",
+                            "Dono",
+                            "=",
+                            "2"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Hide"
+                          },
+                          "parameters": [
+                            "TextoPedidoErrado"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "ClienteAtual",
+                            "=",
+                            "\"Jacinto\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "TextoGenotipoErrado",
+                            "Dono",
+                            "=",
+                            "2"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Hide"
+                          },
+                          "parameters": [
+                            "TextoGenotipoErrado"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "SceneJustBegins"
+                      },
+                      "parameters": [
+                        "EstadoAtendimento"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "ClienteAtual",
+                        "=",
+                        "\"Jacinto\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "EstadoAtendimento",
+                        "=",
+                        "8"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Balao_Jacinto",
+                        "TipoBalao",
+                        "=",
+                        "3"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "TextoPedidoCorreto",
+                        "Dono",
+                        "=",
+                        "2"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "ShowLayer"
+                      },
+                      "parameters": [
+                        "",
+                        "\"Pedido Correto\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Show"
+                      },
+                      "parameters": [
+                        "Cliente_Jacinto",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Cliente_Jacinto",
+                        "Animation",
+                        "=",
+                        "\"Certo\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Show"
+                      },
+                      "parameters": [
+                        "Balao_Jacinto",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoPedidoCorreto",
+                        "Text",
+                        "=",
+                        "GlobalVariableString(Clientes.Jacinto.PedidoCorreto)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Show"
+                      },
+                      "parameters": [
+                        "TextoPedidoCorreto",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Show"
+                      },
+                      "parameters": [
+                        "TextoNomeCliente",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResetTimer"
+                      },
+                      "parameters": [
+                        "",
+                        "\"SaidaCliente\""
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "colorB": 228,
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
+              "folded": true,
               "name": "Lógica da Flor Entregue com o Pedido do Cliente",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
-              "events": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Entregou AA"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "EstadoAtendimento",
+                        "=",
+                        "3"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "GenotipoFlorEntregue",
+                        "=",
+                        "\"AA\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "CorFlorEntregue",
+                        "=",
+                        "\"Azul\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "EstadoAtendimento",
+                        "=",
+                        "4"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Entregou Aa"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "EstadoAtendimento",
+                        "=",
+                        "3"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "GenotipoFlorEntregue",
+                        "=",
+                        "\"Aa\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "CorFlorEntregue",
+                        "=",
+                        "\"Azul\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "EstadoAtendimento",
+                        "=",
+                        "4"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Entregou aa"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "EstadoAtendimento",
+                        "=",
+                        "3"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "GenotipoFlorEntregue",
+                        "=",
+                        "\"aa\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "CorFlorEntregue",
+                        "=",
+                        "\"Laranja\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "EstadoAtendimento",
+                        "=",
+                        "4"
+                      ]
+                    }
+                  ]
+                }
+              ],
               "parameters": []
-            },
-            {
-              "type": "BuiltinCommonInstructions::Comment",
-              "color": {
-                "b": 109,
-                "g": 230,
-                "r": 255,
-                "textB": 0,
-                "textG": 0,
-                "textR": 0
-              },
-              "comment": "Entregou AA"
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "EstadoAtendimento",
-                    "=",
-                    "3"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "GenotipoFlorEntregue",
-                    "=",
-                    "\"AA\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetStringVariable"
-                  },
-                  "parameters": [
-                    "CorFlorEntregue",
-                    "=",
-                    "\"Azul\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "EstadoAtendimento",
-                    "=",
-                    "4"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Comment",
-              "color": {
-                "b": 109,
-                "g": 230,
-                "r": 255,
-                "textB": 0,
-                "textG": 0,
-                "textR": 0
-              },
-              "comment": "Entregou Aa"
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "EstadoAtendimento",
-                    "=",
-                    "3"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "GenotipoFlorEntregue",
-                    "=",
-                    "\"Aa\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetStringVariable"
-                  },
-                  "parameters": [
-                    "CorFlorEntregue",
-                    "=",
-                    "\"Azul\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "EstadoAtendimento",
-                    "=",
-                    "4"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Comment",
-              "color": {
-                "b": 109,
-                "g": 230,
-                "r": 255,
-                "textB": 0,
-                "textG": 0,
-                "textR": 0
-              },
-              "comment": "Entregou aa"
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "EstadoAtendimento",
-                    "=",
-                    "3"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "GenotipoFlorEntregue",
-                    "=",
-                    "\"aa\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetStringVariable"
-                  },
-                  "parameters": [
-                    "CorFlorEntregue",
-                    "=",
-                    "\"Laranja\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "EstadoAtendimento",
-                    "=",
-                    "4"
-                  ]
-                }
-              ]
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -61097,16 +63915,6 @@
                     "=",
                     "6"
                   ]
-                },
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "FaseConcluida",
-                    "True",
-                    "30"
-                  ]
                 }
               ]
             },
@@ -61807,6 +64615,723 @@
               ]
             },
             {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Jacinto"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Pedido Atendido"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "4"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "CorFlorEntregue",
+                    "=",
+                    "GlobalVariableString(CorSolicitada)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    "TipoBalao",
+                    "=",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "GenotipoFlorEntregue",
+                    "=",
+                    "GlobalVariableString(GenotipoSolicitado)"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "5"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EntregaCorreta",
+                    "True",
+                    "True"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Se precisar do genótipo para aceitar, colocar a condição abaixo"
+            },
+            {
+              "disabled": true,
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "GenotipoFlorEntregue",
+                    "=",
+                    "GenotipoSolicitado"
+                  ]
+                }
+              ],
+              "actions": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Animação Feliz"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "5"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "EntregaCorreta",
+                    "True",
+                    "5"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    "TipoBalao",
+                    "=",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedido",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoAguardando",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoEspera",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedidoErrado",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoGenotipoErrado",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedidoCorreto",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoPedido"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoAguardando"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoEspera"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoPedidoErrado"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoGenotipoErrado"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "HideLayer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Pedido Errado\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ShowLayer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Pedido Correto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Cliente_Jacinto",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "Cliente_Jacinto",
+                    "Animation",
+                    "=",
+                    "\"Certo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TextoPedidoCorreto",
+                    "Text",
+                    "=",
+                    "GlobalVariableString(Clientes.Jacinto.PedidoCorreto)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TextoPedidoCorreto",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "6"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "FaseConcluida",
+                    "True",
+                    "30"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Pedido Não Atendido"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "4"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    "TipoBalao",
+                    "=",
+                    "4"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "CorFlorEntregue",
+                    "!=",
+                    "GlobalVariableString(CorSolicitada)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "GenotipoFlorEntregue",
+                    "!=",
+                    "GlobalVariableString(GenotipoSolicitado)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedidoErrado",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "5"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EntregaCorreta",
+                    "False",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TextoPedidoErrado",
+                    "Text",
+                    "=",
+                    "GlobalVariableString(Clientes.Jacinto.PedidoErrado)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Animação Triste"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "5"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "EntregaCorreta",
+                    "False",
+                    "5"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    "TipoBalao",
+                    "=",
+                    "4"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedido",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoAguardando",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoEspera",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedidoErrado",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "TextoPedidoCorreto",
+                    "Dono",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoPedido"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoAguardando"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoEspera"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoPedidoCorreto"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoGenotipoErrado"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "HideLayer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Pedido Correto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ShowLayer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Pedido Errado\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Cliente_Jacinto",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "Cliente_Jacinto",
+                    "Animation",
+                    "=",
+                    "\"Errado\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TextoPedidoErrado",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "7"
+                  ]
+                }
+              ]
+            },
+            {
               "disabled": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [],
@@ -62217,6 +65742,16 @@
                     "+",
                     "1"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "+",
+                    "\"Íris\""
+                  ]
                 }
               ]
             },
@@ -62327,7 +65862,129 @@
                   "parameters": [
                     "IndiceCliente",
                     "+",
-                    "1"
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Saída Jacinto"
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Jacinto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "8"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"SaidaCliente\"",
+                    ">",
+                    "3"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoNomeCliente"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Cliente_Jacinto"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Balao_Jacinto"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "HideLayer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Pedido Correto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"EsperaCliente\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "IndiceCliente",
+                    "+",
+                    "3"
                   ]
                 },
                 {
@@ -62508,7 +66165,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Lógica do Botão Próximo Nível e Menu Inicial",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -62535,6 +66191,24 @@
                   "parameters": [
                     "",
                     "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Visible"
+                  },
+                  "parameters": [
+                    "BotaoProximoNivel"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Fim\""
                   ]
                 }
               ],
@@ -62583,19 +66257,27 @@
                     "",
                     "\"Left\""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "Visible"
+                  },
+                  "parameters": [
+                    "BotaoMenuInicial"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ClienteAtual",
+                    "=",
+                    "\"Fim\""
+                  ]
                 }
               ],
               "actions": [
-                {
-                  "type": {
-                    "value": "Scene"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Menu Inicial\"",
-                    ""
-                  ]
-                },
                 {
                   "type": {
                     "value": "SetNumberVariable"
@@ -62604,6 +66286,306 @@
                     "FaseAtual",
                     "=",
                     "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "IndiceCliente",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoAtendimento",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "PedidoAtivo",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EntregaSolicitada",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "FaseConcluida",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Inicializado",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.TemFlor",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.TemSementeFilho",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.Entregue",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.GenotipoSementeFilho",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.Animacao",
+                    "=",
+                    "\"Vaso Vazio\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.AnimacaoPlanta",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso1.QuadroPlanta",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.TemFlor",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.TemSementeFilho",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.Entregue",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.GenotipoSementeFilho",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.Animacao",
+                    "=",
+                    "\"Vaso Vazio\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.AnimacaoPlanta",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso2.QuadroPlanta",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.TemFlor",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.TemSementeFilho",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.Entregue",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.GenotipoSementeFilho",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.Animacao",
+                    "=",
+                    "\"Vaso Vazio\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.AnimacaoPlanta",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "EstadoCultivo.Vasos.Vaso3.QuadroPlanta",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "EntregaCorreta",
+                    "False",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "VasoFlorEntregue",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Scene"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Menu Inicial\"",
+                    ""
                   ]
                 }
               ]
@@ -62868,7 +66850,7 @@
           "isLocked": false,
           "name": "Pedido Correto",
           "renderingType": "",
-          "visibility": true,
+          "visibility": false,
           "cameras": [],
           "effects": [
             {
@@ -78968,6 +82950,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Janela de Consulta do Pedido",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -79300,7 +83283,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Jasmin"
+                  "comment": "Íris"
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -79336,7 +83319,76 @@
                         "TextoPedidoCliente",
                         "Text",
                         "=",
-                        "GlobalVariableString(Clientes.Jasmin.TextoPedido)"
+                        "GlobalVariableString(Clientes.Íris.TextoPedido)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Show"
+                      },
+                      "parameters": [
+                        "TextoNomeCliente",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Show"
+                      },
+                      "parameters": [
+                        "TextoPedidoCliente",
+                        ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Jacinto"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "ClienteAtual",
+                        "=",
+                        "\"Jacinto\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoNomeCliente",
+                        "Text",
+                        "=",
+                        "GlobalVariableString(Clientes.Jacinto.Nome)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoPedidoCliente",
+                        "Text",
+                        "=",
+                        "GlobalVariableString(Clientes.Jacinto.TextoPedido)"
                       ]
                     },
                     {
