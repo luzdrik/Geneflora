@@ -2296,6 +2296,13 @@
         "name": "assets/Clientes/Jacinto/errado.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/Fontes/Sniglet-Regular.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "assets/Fontes/Sniglet-Regular.ttf",
+        "userAdded": false
       }
     ]
   },
@@ -2526,6 +2533,7 @@
           ]
         },
         {
+          "folded": true,
           "name": "Jacinto",
           "persistentUuid": "affae857-de12-4df3-8738-1b81a4109881",
           "type": "structure",
@@ -2750,7 +2758,7 @@
               "name": "Objeto",
               "persistentUuid": "190c3492-73bb-48ff-b202-1ace9c7903e2",
               "type": "string",
-              "value": "Cliente_Érico"
+              "value": "Cliente_Íris"
             },
             {
               "name": "PedidoCorreto",
@@ -14043,7 +14051,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Sistema de Clientes e Entrega de Flor",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -53055,7 +53062,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.8141881203710316,
+        "zoomFactor": 1.134371579716151,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -54107,37 +54114,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 94,
-          "hidden": true,
-          "keepRatio": true,
-          "layer": "Concluiu o Nível",
-          "locked": true,
-          "name": "BotaoProximoNivel",
-          "persistentUuid": "46afc51d-c534-4d16-a2e2-72d25146fe81",
-          "sealed": true,
-          "width": 289,
-          "x": 569,
-          "y": 416,
-          "zOrder": 89,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
           "height": 110,
           "hidden": true,
           "keepRatio": true,
           "layer": "Concluiu o Nível",
-          "locked": true,
           "name": "BotaoMenuInicial",
           "persistentUuid": "49b7fa90-e6e3-48e7-a06e-2074e9e1b6e2",
-          "sealed": true,
           "width": 165,
-          "x": 413,
-          "y": 404,
+          "x": 549,
+          "y": 422,
           "zOrder": 90,
           "numberProperties": [],
           "stringProperties": [],
@@ -54147,7 +54132,7 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 191,
+          "height": 155,
           "hidden": true,
           "keepRatio": true,
           "layer": "Concluiu o Nível",
@@ -54155,9 +54140,9 @@
           "name": "Comemoracao",
           "persistentUuid": "75db5dd0-00e0-4ed0-8f6c-940692a715a4",
           "sealed": true,
-          "width": 315,
-          "x": 369,
-          "y": 236,
+          "width": 255,
+          "x": 396,
+          "y": 244,
           "zOrder": 91,
           "numberProperties": [],
           "stringProperties": [],
@@ -54370,7 +54355,7 @@
           "customSize": true,
           "depth": 1,
           "flippedX": true,
-          "height": 244,
+          "height": 257,
           "hidden": true,
           "keepRatio": true,
           "layer": "Aceitou Pedido",
@@ -54380,7 +54365,7 @@
           "sealed": true,
           "width": 542,
           "x": 363,
-          "y": 60,
+          "y": 51,
           "zOrder": 98,
           "numberProperties": [],
           "stringProperties": [],
@@ -54557,6 +54542,25 @@
               "value": 2
             }
           ]
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "hidden": true,
+          "keepRatio": true,
+          "layer": "Concluiu o Nível",
+          "locked": true,
+          "name": "TextoObrigado",
+          "persistentUuid": "7559842e-ac1c-401f-a9a9-0228e38951e8",
+          "sealed": true,
+          "width": 0,
+          "x": 471,
+          "y": 406,
+          "zOrder": 106,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [
@@ -57211,6 +57215,50 @@
               ]
             }
           ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TextoObrigado",
+          "persistentUuid": "658084aa-0158-4e28-8be4-e6ca8704b45a",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Obrigado(a) por jogar Geneflora! ❤️",
+          "font": "assets/Fontes/Sniglet-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "b": 0,
+            "g": 0,
+            "r": 0
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Obrigado(a) por jogar Geneflora! ❤️",
+            "font": "assets/Fontes/Sniglet-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "0;0;0"
+          }
         }
       ],
       "objectsFolderStructure": {
@@ -57332,6 +57380,9 @@
           },
           {
             "objectName": "TextoConclusaoFase"
+          },
+          {
+            "objectName": "TextoObrigado"
           },
           {
             "objectName": "Seta"
@@ -62121,42 +62172,6 @@
                           ]
                         }
                       ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "StringVariable"
-                          },
-                          "parameters": [
-                            "ClienteAtual",
-                            "=",
-                            "\"Jacinto\""
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "TextoGenotipoErrado",
-                            "Dono",
-                            "=",
-                            "2"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "Hide"
-                          },
-                          "parameters": [
-                            "TextoGenotipoErrado"
-                          ]
-                        }
-                      ]
                     }
                   ]
                 },
@@ -64840,17 +64855,6 @@
                     "value": "NumberObjectVariable"
                   },
                   "parameters": [
-                    "TextoGenotipoErrado",
-                    "Dono",
-                    "=",
-                    "2"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "NumberObjectVariable"
-                  },
-                  "parameters": [
                     "TextoPedidoCorreto",
                     "Dono",
                     "=",
@@ -64899,14 +64903,6 @@
                   },
                   "parameters": [
                     "TextoPedidoErrado"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Hide"
-                  },
-                  "parameters": [
-                    "TextoGenotipoErrado"
                   ]
                 },
                 {
@@ -66143,6 +66139,15 @@
                   },
                   "parameters": [
                     "TextoConclusaoFase",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TextoObrigado",
                     ""
                   ]
                 },
