@@ -3,7 +3,7 @@
   Geneflora
 </h1>
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-darkviolet?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-concluído-pink?style=for-the-badge)
 
 <table align="center" border="0" style="border: none;">
   <tr>
