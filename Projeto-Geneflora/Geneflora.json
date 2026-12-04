@@ -23371,11 +23371,26 @@
             },
             {
               "name": "RegadorFoiSolto",
+              "persistentUuid": "129b03f3-53d8-4a65-96d8-0faa97a38f48",
               "type": "boolean",
               "value": false
             }
           ],
-          "effects": [],
+          "effects": [
+            {
+              "effectType": "Glow",
+              "name": "Power-up Glow",
+              "doubleParameters": {
+                "distance": 20,
+                "innerStrength": 0,
+                "outerStrength": 10
+              },
+              "stringParameters": {
+                "color": "255;230;166"
+              },
+              "booleanParameters": {}
+            }
+          ],
           "behaviors": [
             {
               "name": "Draggable",
@@ -25218,7 +25233,21 @@
               "value": ""
             }
           ],
-          "effects": [],
+          "effects": [
+            {
+              "effectType": "Glow",
+              "name": "Power-up Glow",
+              "doubleParameters": {
+                "distance": 20,
+                "innerStrength": 0,
+                "outerStrength": 10
+              },
+              "stringParameters": {
+                "color": "255;230;166"
+              },
+              "booleanParameters": {}
+            }
+          ],
           "behaviors": [],
           "animations": [
             {
@@ -32804,6 +32833,7 @@
           "colorG": 74,
           "colorR": 215,
           "creationTime": 0,
+          "folded": true,
           "name": "Hover",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -35635,6 +35665,17 @@
                         "False",
                         "\"Vaso Vazio\""
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "Vasos",
+                        "Effect",
+                        "\"Power-up Glow\"",
+                        "no"
+                      ]
                     }
                   ],
                   "events": [
@@ -36082,6 +36123,17 @@
                         "False",
                         "\"Vaso Vazio\""
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "Vasos",
+                        "Effect",
+                        "\"Power-up Glow\"",
+                        "no"
+                      ]
                     }
                   ],
                   "events": [
@@ -36465,6 +36517,17 @@
                         "EstadoCultivo.Vasos.Vaso3.Entregue",
                         "False",
                         "\"Vaso Vazio\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "Vasos",
+                        "Effect",
+                        "\"Power-up Glow\"",
+                        "no"
                       ]
                     }
                   ],
@@ -45806,7 +45869,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Plantio: Selecionar um Vaso para Semente Gerada",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -46149,7 +46211,7 @@
                   },
                   "parameters": [
                     "Vasos",
-                    "TemFlor",
+                    "TemSementeFilho",
                     "True",
                     ""
                   ]
@@ -46552,17 +46614,6 @@
                             "=",
                             "1"
                           ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Placa_Vazia",
-                            "IdVaso",
-                            "=",
-                            "Vasos.IdVaso"
-                          ]
                         }
                       ],
                       "actions": [
@@ -46912,17 +46963,6 @@
                             "=",
                             "2"
                           ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Placa_Vazia",
-                            "IdVaso",
-                            "=",
-                            "Vasos.IdVaso"
-                          ]
                         }
                       ],
                       "actions": [
@@ -47271,17 +47311,6 @@
                             "IdVaso",
                             "=",
                             "3"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Placa_Vazia",
-                            "IdVaso",
-                            "=",
-                            "Vasos.IdVaso"
                           ]
                         }
                       ],
@@ -49272,11 +49301,10 @@
                 },
                 {
                   "type": {
-                    "value": "Delete"
+                    "value": "Hide"
                   },
                   "parameters": [
-                    "Placa_Vazia",
-                    ""
+                    "Placa_Vazia"
                   ]
                 }
               ],
@@ -81264,6 +81292,17 @@
                         "False",
                         "\"Vaso Vazio\""
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "Vasos",
+                        "Effect",
+                        "\"Power-up Glow\"",
+                        "no"
+                      ]
                     }
                   ],
                   "events": [
@@ -81649,6 +81688,17 @@
                         "False",
                         "\"Vaso Vazio\""
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "Vasos",
+                        "Effect",
+                        "\"Power-up Glow\"",
+                        "no"
+                      ]
                     }
                   ],
                   "events": [
@@ -82032,6 +82082,17 @@
                         "EstadoCultivo.Vasos.Vaso3.Entregue",
                         "False",
                         "\"Vaso Vazio\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "Vasos",
+                        "Effect",
+                        "\"Power-up Glow\"",
+                        "no"
                       ]
                     }
                   ],
@@ -91155,7 +91216,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Plantio: Selecionar um Vaso para Semente Gerada",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -91498,7 +91558,7 @@
                   },
                   "parameters": [
                     "Vasos",
-                    "TemFlor",
+                    "TemSementeFilho",
                     "True",
                     ""
                   ]
@@ -91877,17 +91937,6 @@
                             "=",
                             "1"
                           ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Placa_Vazia",
-                            "IdVaso",
-                            "=",
-                            "Vasos.IdVaso"
-                          ]
                         }
                       ],
                       "actions": [
@@ -92193,17 +92242,6 @@
                             "=",
                             "2"
                           ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Placa_Vazia",
-                            "IdVaso",
-                            "=",
-                            "Vasos.IdVaso"
-                          ]
                         }
                       ],
                       "actions": [
@@ -92508,17 +92546,6 @@
                             "IdVaso",
                             "=",
                             "3"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Placa_Vazia",
-                            "IdVaso",
-                            "=",
-                            "Vasos.IdVaso"
                           ]
                         }
                       ],
@@ -94489,11 +94516,10 @@
                 },
                 {
                   "type": {
-                    "value": "Delete"
+                    "value": "Hide"
                   },
                   "parameters": [
-                    "Placa_Vazia",
-                    ""
+                    "Placa_Vazia"
                   ]
                 }
               ],
